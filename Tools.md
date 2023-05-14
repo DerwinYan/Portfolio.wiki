@@ -98,5 +98,7 @@ Populating map on init
 ```
 ## Non C++ QOL tool
 Semaphores IRL
+
 ![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/callToAction.png)
+
 ![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/outcome.png)
