@@ -1,3 +1,7 @@
+## Overview
+![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma1.png)
+![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma2.png)
+
 ## Creating materials & passing data to shaders
 Problem statement:
 - Ensure CPU and GPU coherent data
