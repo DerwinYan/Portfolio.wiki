@@ -9,6 +9,7 @@ Problem statement:
 - Handle textures and other integral types
 
 ![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/materialOutline.png)
+
 Material class
 ```c++
 class Material
