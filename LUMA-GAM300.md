@@ -8,6 +8,8 @@ Problem statement:
 - Store different uniforms for engine and editor usage
 - Handle textures and other integral types
 
+![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/materialOutline.png)
+
 Populating material uniforms
 ```c++
 void Material::PopulateUniforms()
