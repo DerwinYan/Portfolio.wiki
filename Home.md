@@ -7,7 +7,8 @@ Role: Graphics Lead
 todo: insert link
 
 ### [CPU based path tracer](https://github.com/DerwinYan/Portfolio/wiki/LuxTracer)
-Interactive real time path tracer emulating raytracing pipeline. Utilizes multithreading, SIMD. 
+Interactive real time path tracer emulating raytracing pipeline. Utilizes multithreading, SIMD.  
+*[Public repo](https://github.com/DerwinYan/LuxTracer)*
 
 ### [Spatial partitioning](https://github.com/DerwinYan/Portfolio/wiki/Spatial-partitioning)
 Spatial partitioning making use of adaptive octrees, BSPs and top/bottom down BVH
