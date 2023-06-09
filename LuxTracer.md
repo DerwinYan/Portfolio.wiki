@@ -1,3 +1,4 @@
+*[Public repo](https://github.com/DerwinYan/LuxTracer)*  
 Thread pools + SIMD optimization
 ![](https://github.com/DerwinYan/LuxTracer/raw/main/renders/yesBG.png)
 
