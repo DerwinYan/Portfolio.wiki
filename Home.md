@@ -1,25 +1,37 @@
 # C++
-### Luma (3rd year software engineering project)
+### [LUMA](https://github.com/DerwinYan/Portfolio/wiki/LUMA) (3rd year software engineering project)
 Role: Graphics Lead | Tools programmer
-todo: insert link
 
-### Black Dungeon (2nd year software engineering project)
+
+### [Black Dungeon](https://github.com/DerwinYan/Portfolio/wiki/Black-Dungeon) (2nd year software engineering project)
 Role: Graphics Lead
 todo: insert link
 
-### Personal projects
-#### CPU based path tracer 
-#### Page memory allocator
+### [CPU based path tracer](https://github.com/DerwinYan/Portfolio/wiki/LuxTracer)
+Interactive real time path tracer emulating raytracing pipeline. Utilizes multithreading, SIMD. 
+
+### [Page memory allocator](https://github.com/DerwinYan/Portfolio/wiki/Page-Memory-Allocator)
+Page based memory allocator
 
 # GPGPU
-### CUDA
-### Compute shaders w Vulkan
+### [CUDA and Compute shader w Vulkan](https://github.com/DerwinYan/Portfolio/wiki/GPGPU)
+- Matrix multiplication
+- Kirsch edge detection
+- Histogram equalizer
 
 # C#
-### Minecraft in VR for WebXR
+### [Minecraft in VR for WebXR](https://github.com/DerwinYan/Portfolio/wiki/Minecraft-VR)
+Teaching players the basics of Mekanism, a minecraft mod. Made in Unity for Quest 2
 
 # HTML | JS | TS
-### Chemistry lesson in VR for WebXR
+### [Chemistry lesson in VR for WebXR](https://github.com/DerwinYan/Portfolio/wiki/HTML-%7C-JS-%7C-TS)
+Small chemistry lesson on how to create H2O from H2 and O2 molecules.
+- BabylonJS
+- Typescript
+- NodeJS
 
 # Python
-### Machine learning
+### [Machine learning](https://github.com/DerwinYan/Portfolio/wiki/Machine-Learning)
+Machine learning in Python
+- Linear regression
+- K nearest neighbors
