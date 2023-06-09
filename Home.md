@@ -2,7 +2,6 @@
 ### [LUMA](https://github.com/DerwinYan/Portfolio/wiki/LUMA) (3rd year software engineering project)
 Role: Graphics Lead | Tools programmer
 
-
 ### [Black Dungeon](https://github.com/DerwinYan/Portfolio/wiki/Black-Dungeon) (2nd year software engineering project)
 Role: Graphics Lead
 todo: insert link
@@ -11,7 +10,12 @@ todo: insert link
 Interactive real time path tracer emulating raytracing pipeline. Utilizes multithreading, SIMD. 
 
 ### [Page memory allocator](https://github.com/DerwinYan/Portfolio/wiki/Page-Memory-Allocator)
-Page based memory allocator
+Generic page based allocator that can be integrated with other projects when needed
+
+### [Low level optimizations](https://github.com/DerwinYan/Portfolio/wiki/Low-Level-Optimization)
+Low level optimizations using
+- Loop unrolling
+- Writing cache friendly code
 
 # GPGPU
 ### [CUDA and Compute shader w Vulkan](https://github.com/DerwinYan/Portfolio/wiki/GPGPU)
