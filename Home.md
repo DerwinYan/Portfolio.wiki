@@ -9,6 +9,9 @@ todo: insert link
 ### [CPU based path tracer](https://github.com/DerwinYan/Portfolio/wiki/LuxTracer)
 Interactive real time path tracer emulating raytracing pipeline. Utilizes multithreading, SIMD. 
 
+### [Spatial partitioning](https://github.com/DerwinYan/Portfolio/wiki/Spatial-partitioning)
+Spatial partitioning making use of adaptive octrees, BSPs and top/bottom down BVH
+
 ### [Page memory allocator](https://github.com/DerwinYan/Portfolio/wiki/Page-Memory-Allocator)
 Generic page based allocator that can be integrated with other projects when needed
 
