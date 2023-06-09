@@ -1,9 +1,15 @@
 ## Overview
 Atmospheric 3d puzzle game
 
-Main role in team: Graphics lead handling rendering, light transport and post processing. Led team of 2 other graphics programmers and planned out tasks for sprints.
-![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma1.png)
-![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma2.png)
+Main role in team: Graphics lead handling rendering, light transport and post processing. Led team of 2 other graphics programmers and planned out tasks for sprints.  
+Renderer features
+- Deferred shading with light volumes
+- Sphere vs Plane culling
+- Cascaded shadows
+- Bloom post processing based on Call of Duty: Advanced Warfare presentation
+- Texture compression  
+![](https://github.com/DerwinYan/Portfolio/blob/main/luma/luma1.png)
+![](https://github.com/DerwinYan/Portfolio/blob/main/luma/luma2.png)
 
 ## Creating materials & passing data to shaders
 Problem statement:
@@ -11,7 +17,7 @@ Problem statement:
 - Store different uniforms for engine and editor usage
 - Handle textures and other integral types
 
-![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/materialOutline.png)
+![](https://github.com/DerwinYan/Portfolio/blob/main/luma/materialOutline.png)
 
 Material class
 ```c++
