@@ -8,8 +8,8 @@ Role: Graphics Lead
 todo: insert link
 
 ### Personal projects
-- CPU based path tracer 
-- Page memory allocator
+#### CPU based path tracer 
+#### Page memory allocator
 
 # GPGPU
 ### CUDA
