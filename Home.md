@@ -12,14 +12,14 @@ todo: insert link
 - Page memory allocator
 
 # GPGPU
-- CUDA
-- Compute shaders w Vulkan
+### CUDA
+### Compute shaders w Vulkan
 
 # C#
-- Minecraft in VR for WebXR
+### Minecraft in VR for WebXR
 
 # HTML | JS | TS
-- Chemistry lesson in VR for WebXR
+### Chemistry lesson in VR for WebXR
 
 # Python
-- Machine learning
+### Machine learning
