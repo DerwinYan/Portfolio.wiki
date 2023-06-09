@@ -1,4 +1,7 @@
 ## Overview
+Atmospheric 3d puzzle game
+
+Main role in team: Graphics lead handling rendering, light transport and post processing. Led team of 2 other graphics programmers and planned out tasks for sprints.
 ![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma1.png)
 ![](https://github.com/DerwinYan/NetVirtaInterview/blob/main/luma2.png)
 
