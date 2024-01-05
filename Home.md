@@ -1,3 +1,5 @@
+Aspiring rendering engineer who loves to make things look pretty and fast. I don't believe in talent, only in hard work!
+
 # C++
 ### [LUMA](https://github.com/DerwinYan/Portfolio/wiki/LUMA) (3rd year software engineering project)
 Role: Graphics Lead | Tools programmer
