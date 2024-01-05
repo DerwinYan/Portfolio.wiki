@@ -122,7 +122,7 @@ namespace lux::math
 		struct { float r; float g; float b; };
 		__m128 vector;
 
-		//Targets sign bit of floating point (Thanks to https://github.com/pelletier/vector3/blob/master/vector3.h)
+		//Targets sign bit of floating point
 		inline static const __m128 SIGNMASK = _mm_castsi128_ps(_mm_set1_epi32(0x80000000));
 
 		vec3() : vector{ _mm_setzero_ps() } {}
@@ -228,7 +228,7 @@ namespace lux::math
 		//	lhs.x * rhs.y - lhs.y * rhs.x
 		//);
 
-		//Thanks to https://github.com/pelletier/vector3/blob/master/vector3.h
+		
 		return _mm_sub_ps(
 			_mm_mul_ps(_mm_shuffle_ps(lhs.vector, lhs.vector, _MM_SHUFFLE(3, 0, 2, 1)), _mm_shuffle_ps(rhs.vector, rhs.vector, _MM_SHUFFLE(3, 1, 0, 2))),
 			_mm_mul_ps(_mm_shuffle_ps(lhs.vector, lhs.vector, _MM_SHUFFLE(3, 1, 0, 2)), _mm_shuffle_ps(rhs.vector, rhs.vector, _MM_SHUFFLE(3, 0, 2, 1)))
